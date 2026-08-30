@@ -1,0 +1,6 @@
+{
+  "name": "Asistente de Tribunal Penal de Guayaquil",
+  "description": "Aplicación de gestión para la Fase de Ejecución de Sentencias Condenatorias en el Cantón Guayaquil, Ecuador. Automatiza la extracción de datos y la generación de oficios definitivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
